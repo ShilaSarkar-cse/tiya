@@ -1,2 +1,2 @@
 # tiya
-this is mu 2nd repo
+this is my 2nd repo.lets start our journey
